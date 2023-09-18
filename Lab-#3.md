@@ -3,3 +3,5 @@ In this lab, I set up a dhcp system for my virtual LAN. It went smoothly for the
 Some new commands:
 * history -c (Clears code history on linux)
 * man hier (pulls the file hierarchy for your directory
+
+To set up the IP for a CENTOS system, nmuti has to be used, and setting up the connection is straightforward from there

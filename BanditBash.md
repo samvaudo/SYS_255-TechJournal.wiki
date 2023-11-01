@@ -131,4 +131,17 @@ LV12
 
 `cat data8`
 
+Lv13
+
+`ssh -i sshkey.private bandit14@localhost`
+
+`cat /etc/bandit_pass/bandit14`
+
+Lv14
+
+`netcat localhost 30000`
+
+enter the previous passwd
+
+Lv15
 

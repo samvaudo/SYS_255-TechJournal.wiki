@@ -39,3 +39,21 @@ Lv5
 `find -readable -size 1033c \! -executable`
 
 `cat <whatever you find>`
+
+Lv6
+
+`cd ..` twice
+
+`find -group 'bandit6' -user 'bandit7' -size 33c | grep -v 'permission denied`
+
+should find a file system that doesn't have 'permission denied'
+
+`cat <that directory>`
+
+Lv7
+
+`cat data.txt | grep 'millionth'`
+
+Lv8
+
+`

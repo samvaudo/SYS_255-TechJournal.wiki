@@ -97,6 +97,38 @@ shifts lowercase and uppercase by 13 characters
 
 LV12
 
-`
+`mkdir /tmp/random_dir`
+
+`cd /tmp/random_dir`
+
+`cp ~/data.txt .`
+
+`mv data.txt data`
+
+`xxd -r data > binary`
+
+`mv binary binary.gz`
+
+`gunzip binary.gz`
+
+`bunzip2 binary`
+
+`mv binary.out binary.gz`
+
+`gunzip binary.gz`
+
+`tar -xf binary`
+
+`tar -xf data5.bin`
+
+`bunzip2 data6.bin`
+
+`tar -xf data6.bin.out`
+
+`mv data8.bin data8.gz`
+
+`gunzip data8.gz`
+
+`cat data8`
 
 

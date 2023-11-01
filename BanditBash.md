@@ -26,7 +26,7 @@ Lv3
 
 Lv4
 
-'cd inhere`
+`cd inhere`
 
 `find -readable`
 
@@ -34,7 +34,7 @@ Lv4
 
 Lv5
 
-'cd inhere`
+`cd inhere`
 
 `find -readable -size 1033c \! -executable`
 

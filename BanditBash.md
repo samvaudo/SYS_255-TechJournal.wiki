@@ -87,11 +87,11 @@ Lv10
 
 `base64 --decode data.txt`
 
-decodes data.txt from base64
+decodes ddataata.txt from base64
 
 Lv11
 
-`cat data.txt | tr '[a-z]' '[n-za-m]' | tr '[A-Z]' '[N-ZA-M]''
+`cat data.txt | tr '[a-z]' '[n-za-m]' | tr '[A-Z]' '[N-ZA-M]'`
 
 shifts lowercase and uppercase by 13 characters
 

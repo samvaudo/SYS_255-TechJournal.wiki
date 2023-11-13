@@ -27,7 +27,7 @@ Lv3
 
 `cd inhere`
 
-`file ./-file0*`
+`find`
 
 `cat <whatever you find>`
 

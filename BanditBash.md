@@ -47,7 +47,7 @@ Lv5
 
 `cd inhere`
 
-`find -readable -size 1033c \! -executable`
+`find . -type f -size 1033c ! -executable -exec file {} + | grep ASCII'
 
 finds specified attributes of the file
 

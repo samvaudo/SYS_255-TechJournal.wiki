@@ -37,7 +37,7 @@ Lv4
 
 `cd inhere`
 
-`find -readable`
+`file ./-file0*`
 
 only returns readable files 
 

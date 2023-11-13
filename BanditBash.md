@@ -87,7 +87,7 @@ Lv10
 
 `base64 --decode data.txt`
 
-decodes ddataata.txt from base64
+decodes data.txt from base64
 
 Lv11
 
@@ -133,7 +133,7 @@ LV12
 
 Lv13
 
-`ssh -i sshkey.private bandit14@localhost`
+`ssh -i sshkey.private bandit14@localhost -p 2220`
 
 `cat /etc/bandit_pass/bandit14`
 
@@ -144,4 +144,27 @@ Lv14
 enter the previous passwd
 
 Lv15
+
+`openssl s_client -ign_eof -connect localhost:30001`
+
+enter prev passwd
+
+Lvl16
+
+`nmap -p 31000-32000 -sV  localhost`
+
+`openssl s_client -connect localhost:<host returned>`
+
+enter prev passwd
+
+`mkdir /tmp/thor`
+
+`cd /tmp/thor`
+
+`echo <insert all of private key here> > sshkey.private`
+
+`chmod 600 sshkey.private`
+
+`ssh -i ./sshkey.private bandit17@localhost -p 2220`
+
 
